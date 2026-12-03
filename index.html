@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="calculator">
+    
+    <div class="top-bar">
+        <h1>Calculator</h1>
+        <button id="theme" type="button">Dark mode</button>
+    </div>
+
+    <div id="history"></div>
+    <div id="display">0</div>
+
+    <div class="keys">
+
+        <button data-action="sign">±</button>
+        <button data-action="percent">%</button>
+        <button class="wide" data-action="back">⌫</button>
+
+        <button class="clear" data-action="clear">C</button>
+        <button class="op" data-op="/">÷</button>
+        <button class="op" data-op="*">×</button>
+        <button class="op" data-op="-">-</button>
+
+        <button data-number="7">7</button>
+        <button data-number="8">8</button>
+        <button data-number="9">9</button>
+        <button class="op" data-op="+">+</button>
+
+        <button data-number="4">4</button>
+        <button data-number="5">5</button>
+        <button data-number="6">6</button>
+        <button class="equals" data-action="equals">=</button>
+
+        <button data-number="1">1</button>
+        <button data-number="2">2</button>
+        <button data-number="3">3</button>
+
+        <button data-number="0" class="zero">0</button>
+        <button data-action="dot">.</button>
+    </div>
+
+        <section class="log">
+            <div class="log-head">
+                <h2>Last 5 calculations</h2>
+                <button id="clear-history" type="button">Clear</button>
+            </div>
+            <ul id="history-list"></ul>
+        </section>
+</main>
+
+<script src="script.js"></script> 
+</body>
+</html>
