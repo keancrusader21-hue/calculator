@@ -71,8 +71,8 @@ function pressNumber(digit) {
 
 function pressDot() {
     if (startNew || current === "Error") {
-        current = "0";
-        startNew = "false";
+        current = "0.";
+        startNew = false;
     } else if (!current.includes(".")) {
         current = current + ".";
     }
