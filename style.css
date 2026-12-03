@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    touch-action: manipulation;
 }
 
 body {
@@ -62,9 +63,6 @@ body {
     gap: 0.6rem;
 }
 
-button, .calculator{
-    touch-action: manipulation;
-}
 
 button{
     -webkit-tap-highlight-color: transparent;
